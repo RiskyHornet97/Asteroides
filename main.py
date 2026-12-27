@@ -25,6 +25,7 @@ def main():
             if event.type == pygame.QUIT:
                 return
         screen.fill("black")
+        Slayer.update(dt)
         Slayer.draw(screen)
         pygame.display.flip()
         dt = clock.tick(60) / 1000
