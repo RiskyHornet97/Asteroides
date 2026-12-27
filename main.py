@@ -1,3 +1,7 @@
+# Para empezar nuevamente se usa:
+# cd Boot.dev/Asteroids/asteroides
+# source .venv/bin/activate
+
 import pygame
 from constants import SCREEN_WIDTH, SCREEN_HEIGHT
 from logger import log_state
