@@ -35,18 +35,25 @@ def main():
 
     while True:
         log_state()
-        for event in pygame.event.get():
+        for event in pygame.event.get(): #Para cuando se cierre el juego (Creo)
             if event.type == pygame.QUIT:
                 return
         screen.fill("black")
         updatable.update(dt)
-        for asteroid in asteroids:
+        for asteroid in asteroids: # Para colisiones de los disparos con los asteroides
+            for shot in shots:
+                choque = shot.collides_with(asteroid)
+                if choque == True:
+                    log_event("asteroid_shot")
+                    shot.kill()
+                    asteroid.kill()
+        for asteroid in asteroids: # Para colisiones del jugador con asteroides
             choque = asteroid.collides_with(Slayer)
             if choque == True:
                 log_event("player_hit")
                 print("Game Over!")
                 sys.exit()
-        for draw in drawable:
+        for draw in drawable: # Para dibujar lo que se tenga que dibujar (jugador, asteroides, balas)
             draw.draw(screen)
         pygame.display.flip()
         dt = clock.tick(60) / 1000

@@ -4,11 +4,11 @@ LINE_WIDTH = 2
 SHOT_RADIUS = 5
 
 # Jugador
-PLAYER_RADIUS = 20
+PLAYER_RADIUS = 20 # Hitbox del jugador
 PLAYER_SPIN = 300 # El curso lo llamo PLAYER_TURN_SPEED
-PLAYER_SPEED = 200
-PLAYER_SHOT_SPEED = 500
-PLAYER_SHOOT_COOLDOWN_SECONDS = 0.3
+PLAYER_SPEED = 200 # Velocidad del jugador
+PLAYER_SHOT_SPEED = 500 # Velocidad del disparo del jugador
+PLAYER_SHOOT_COOLDOWN_SECONDS = 0.3 # Enfriamiento entres los disparos del jugador"
 
 # Asteroides
 ASTEROID_MIN_RADIUS = 20
