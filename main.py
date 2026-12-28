@@ -46,7 +46,7 @@ def main():
                 if choque == True:
                     log_event("asteroid_shot")
                     shot.kill()
-                    asteroid.kill()
+                    asteroid.split()
         for asteroid in asteroids: # Para colisiones del jugador con asteroides
             choque = asteroid.collides_with(Slayer)
             if choque == True:
