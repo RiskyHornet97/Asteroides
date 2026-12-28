@@ -9,6 +9,8 @@ import pygame
 from constants import SCREEN_WIDTH, SCREEN_HEIGHT
 from logger import log_state
 from player import Player
+from asteroid import Asteroid
+from asteroidfield import AsteroidField
 
 def main():
     pygame.init()
@@ -22,6 +24,11 @@ def main():
     drawable = pygame.sprite.Group()
     Player.containers = (updatable, drawable)
     Slayer = Player(SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2)
+    asteroids = pygame.sprite.Group()
+    Asteroid.containers = (asteroids, updatable, drawable)
+    #asteroidfield = pygame.sprite.Group()
+    AsteroidField.containers = (updatable)
+    AssteroidField = AsteroidField()
     while True:
         log_state()
         for event in pygame.event.get():
